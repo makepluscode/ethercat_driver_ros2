@@ -10,6 +10,22 @@ Implementation of a `Hardware Interface` for simple Ethercat module integration 
 
 **For more information, please check the [documentation](https://ICube-Robotics.github.io/ethercat_driver_ros2/).**
 
+## Quick start with Docker
+
+Run the development container with:
+
+```bash
+./docker.sh --build
+```
+
+You can pass a command to execute inside the container before the interactive shell starts, for example:
+
+```bash
+./docker.sh --cmd "colcon build"
+```
+
+See `./docker.sh --help` for all available options.
+
 ## Acknowledgments
 Parts of the driver are based on the implementation of [`SimplECAT`](https://bitbucket.org/bsoe/simplecat/src/master/).
 
